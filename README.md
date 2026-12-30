@@ -167,5 +167,16 @@ A typical test follows this path:
 - `npm run test:debug` run with Playwright inspector
 - `npm run report` open HTML report
 
+## GitHub Actions
+
+The workflow in `.github/workflows/copilot-setup-steps.yml` runs Playwright automatically on:
+
+- pushes to `main`
+- pushes to `master`
+- all pull requests
+- manual runs through `workflow_dispatch`
+
+It installs dependencies, installs Playwright browsers, runs `npx playwright test` with `TEST_ENV=qa`, and uploads the `reports/` and `test-results/` artifacts.
+
 ## test-automation-patterns.md
 - Test automation standards: Page Object Model (POM), page object file structure (pages/), locator best practices, and test patterns (Arrange-Act-Assert). All new and refactored Playwright tests must use page objects.
