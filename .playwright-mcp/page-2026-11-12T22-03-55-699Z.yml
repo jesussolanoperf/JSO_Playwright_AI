@@ -1,0 +1,103 @@
+- generic [active] [ref=f61e1]:
+  - banner [ref=f61e2]:
+    - generic [ref=f61e5]:
+      - link [ref=f61e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f61e9]
+      - list [ref=f61e12]:
+        - listitem [ref=f61e13]:
+          - link " Home" [ref=f61e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f61e15]: 
+            - text: Home
+        - listitem [ref=f61e16]:
+          - link " Products" [ref=f61e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f61e18]: 
+            - text: Products
+        - listitem [ref=f61e19]:
+          - link " Cart" [ref=f61e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f61e21]: 
+            - text: Cart
+        - listitem [ref=f61e22]:
+          - link " Logout" [ref=f61e23] [cursor=pointer]:
+            - /url: /logout
+            - generic [ref=f61e24]: 
+            - text: Logout
+        - listitem [ref=f61e25]:
+          - link " Delete Account" [ref=f61e26] [cursor=pointer]:
+            - /url: /delete_account
+            - generic [ref=f61e27]: 
+            - text: Delete Account
+        - listitem [ref=f61e28]:
+          - link " Test Cases" [ref=f61e29] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f61e30]: 
+            - text: Test Cases
+        - listitem [ref=f61e31]:
+          - link " API Testing" [ref=f61e32] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f61e33]: 
+            - text: API Testing
+        - listitem [ref=f61e34]:
+          - link " Video Tutorials" [ref=f61e35] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f61e36]: 
+            - text: Video Tutorials
+        - listitem [ref=f61e37]:
+          - link " Contact us" [ref=f61e38] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f61e39]: 
+            - text: Contact us
+        - listitem [ref=f61e40]:
+          - generic [ref=f61e41]:
+            - generic [ref=f61e42]: 
+            - text: Logged in as Plan User
+  - generic [ref=f61e44]:
+    - list [ref=f61e46]:
+      - listitem [ref=f61e47]:
+        - link "Home" [ref=f61e48] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f61e49]: Shopping Cart
+    - generic [ref=f61e50]: Proceed To Checkout
+    - table [ref=f61e56]:
+      - rowgroup [ref=f61e57]:
+        - row [ref=f61e58]:
+          - cell "Item" [ref=f61e59]
+          - cell "Description" [ref=f61e60]
+          - cell "Price" [ref=f61e61]
+          - cell "Quantity" [ref=f61e62]
+          - cell "Total" [ref=f61e63]
+          - cell [ref=f61e64]
+      - rowgroup [ref=f61e65]:
+        - row [ref=f61e66]:
+          - cell [ref=f61e67]:
+            - link [ref=f61e68] [cursor=pointer]:
+              - /url: ""
+              - img "Product Image" [ref=f61e69]
+          - cell [ref=f61e70]:
+            - heading [level=4] [ref=f61e71]:
+              - link "Blue Top" [ref=f61e72] [cursor=pointer]:
+                - /url: /product_details/1
+            - paragraph [ref=f61e73]: Women > Tops
+          - cell [ref=f61e74]:
+            - paragraph [ref=f61e75]: Rs. 500
+          - cell [ref=f61e76]:
+            - button "1" [ref=f61e77] [cursor=pointer]
+          - cell [ref=f61e78]:
+            - paragraph [ref=f61e79]: Rs. 500
+          - cell "" [ref=f61e80]
+  - contentinfo [ref=f61e83]:
+    - generic [ref=f61e88]:
+      - heading "Subscription" [level=2] [ref=f61e89]
+      - generic [ref=f61e90]:
+        - textbox "Your email address" [ref=f61e91]
+        - button "" [ref=f61e92] [cursor=pointer]
+        - paragraph [ref=f61e94]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f61e98]: Copyright © 2021 All rights reserved
+  - text: 
+  - generic:
+    - insertion:
+      - generic:
+        - iframe

@@ -1,0 +1,162 @@
+- generic [active] [ref=f25e1]:
+  - banner [ref=f25e2]:
+    - generic [ref=f25e5]:
+      - link [ref=f25e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f25e9]
+      - list [ref=f25e12]:
+        - listitem [ref=f25e13]:
+          - link " Home" [ref=f25e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f25e15]: 
+            - text: Home
+        - listitem [ref=f25e16]:
+          - link " Products" [ref=f25e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f25e18]: 
+            - text: Products
+        - listitem [ref=f25e19]:
+          - link " Cart" [ref=f25e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f25e21]: 
+            - text: Cart
+        - listitem [ref=f25e22]:
+          - link " Signup / Login" [ref=f25e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f25e24]: 
+            - text: Signup / Login
+        - listitem [ref=f25e25]:
+          - link " Test Cases" [ref=f25e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f25e27]: 
+            - text: Test Cases
+        - listitem [ref=f25e28]:
+          - link " API Testing" [ref=f25e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f25e30]: 
+            - text: API Testing
+        - listitem [ref=f25e31]:
+          - link " Video Tutorials" [ref=f25e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f25e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f25e34]:
+          - link " Contact us" [ref=f25e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f25e36]: 
+            - text: Contact us
+  - generic [ref=f25e38]:
+    - img "Website for practice" [ref=f25e39]
+    - textbox "Search Product" [ref=f25e40]: Blue Top
+    - button "" [ref=f25e41] [cursor=pointer]
+  - generic [ref=f25e45]:
+    - generic [ref=f25e47]:
+      - heading "Category" [level=2] [ref=f25e48]
+      - generic [ref=f25e49]:
+        - heading [level=4] [ref=f25e52]:
+          - link " Women" [ref=f25e53] [cursor=pointer]:
+            - /url: "#Women"
+            - generic [ref=f25e54]: 
+            - text: Women
+        - heading [level=4] [ref=f25e58]:
+          - link " Men" [ref=f25e59] [cursor=pointer]:
+            - /url: "#Men"
+            - generic [ref=f25e60]: 
+            - text: Men
+        - heading [level=4] [ref=f25e64]:
+          - link " Kids" [ref=f25e65] [cursor=pointer]:
+            - /url: "#Kids"
+            - generic [ref=f25e66]: 
+            - text: Kids
+      - insertion [ref=f25e69]:
+        - generic [ref=f25e141]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=f25e143]: Discover more
+          - link "SSL Certificates" [ref=f25e144] [cursor=pointer]
+          - link "Website Builder Tools" [ref=f25e149] [cursor=pointer]
+          - link "Managed WordPress Hosting" [ref=f25e154] [cursor=pointer]
+          - link "T SHIRT" [ref=f25e159] [cursor=pointer]
+          - link "T-Shirt" [ref=f25e164] [cursor=pointer]
+          - link "Tshirt" [ref=f25e169] [cursor=pointer]
+          - link "T-Shirts" [ref=f25e174] [cursor=pointer]
+          - link "Shop T-Shirts" [ref=f25e179] [cursor=pointer]
+      - generic [ref=f25e71]:
+        - heading "Brands" [level=2] [ref=f25e72]
+        - list [ref=f25e74]:
+          - listitem [ref=f25e75]:
+            - link "(6) Polo" [ref=f25e76] [cursor=pointer]:
+              - /url: /brand_products/Polo
+              - generic [ref=f25e77]: (6)
+              - text: Polo
+          - listitem [ref=f25e78]:
+            - link "(5) H&M" [ref=f25e79] [cursor=pointer]:
+              - /url: /brand_products/H&M
+              - generic [ref=f25e80]: (5)
+              - text: H&M
+          - listitem [ref=f25e81]:
+            - link "(5) Madame" [ref=f25e82] [cursor=pointer]:
+              - /url: /brand_products/Madame
+              - generic [ref=f25e83]: (5)
+              - text: Madame
+          - listitem [ref=f25e84]:
+            - link "(3) Mast & Harbour" [ref=f25e85] [cursor=pointer]:
+              - /url: /brand_products/Mast & Harbour
+              - generic [ref=f25e86]: (3)
+              - text: Mast & Harbour
+          - listitem [ref=f25e87]:
+            - link "(4) Babyhug" [ref=f25e88] [cursor=pointer]:
+              - /url: /brand_products/Babyhug
+              - generic [ref=f25e89]: (4)
+              - text: Babyhug
+          - listitem [ref=f25e90]:
+            - link "(3) Allen Solly Junior" [ref=f25e91] [cursor=pointer]:
+              - /url: /brand_products/Allen Solly Junior
+              - generic [ref=f25e92]: (3)
+              - text: Allen Solly Junior
+          - listitem [ref=f25e93]:
+            - link "(3) Kookie Kids" [ref=f25e94] [cursor=pointer]:
+              - /url: /brand_products/Kookie Kids
+              - generic [ref=f25e95]: (3)
+              - text: Kookie Kids
+          - listitem [ref=f25e96]:
+            - link "(5) Biba" [ref=f25e97] [cursor=pointer]:
+              - /url: /brand_products/Biba
+              - generic [ref=f25e98]: (5)
+              - text: Biba
+    - generic [ref=f25e100]:
+      - heading "Searched Products" [level=2] [ref=f25e101]
+      - generic [ref=f25e103]:
+        - generic [ref=f25e104]:
+          - generic [ref=f25e105]:
+            - img "ecommerce website products" [ref=f25e106]
+            - heading "Rs. 500" [level=2] [ref=f25e107]
+            - paragraph [ref=f25e108]: Blue Top
+            - generic [ref=f25e109] [cursor=pointer]:
+              - generic [ref=f25e110]: 
+              - text: Add to cart
+          - generic [ref=f25e111]:
+            - heading "Rs. 500" [level=2] [ref=f25e112]
+            - paragraph [ref=f25e113]: Blue Top
+            - generic [ref=f25e114] [cursor=pointer]:
+              - generic [ref=f25e115]: 
+              - text: Add to cart
+        - list [ref=f25e117]:
+          - listitem [ref=f25e118]:
+            - link " View Product" [ref=f25e119] [cursor=pointer]:
+              - /url: /product_details/1
+              - generic [ref=f25e120]: 
+              - text: View Product
+  - contentinfo [ref=f25e121]:
+    - generic [ref=f25e126]:
+      - heading "Subscription" [level=2] [ref=f25e127]
+      - generic [ref=f25e128]:
+        - textbox "Your email address" [ref=f25e129]
+        - button "" [ref=f25e130] [cursor=pointer]
+        - paragraph [ref=f25e132]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f25e136]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=f25e138]:
+    - generic [ref=f25e185]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f25e187]: Discover more
+      - link "Website Hosting Services" [ref=f25e188] [cursor=pointer]
+      - link "Domain Registration" [ref=f25e193] [cursor=pointer]
+      - link "Email Hosting Solutions" [ref=f25e198] [cursor=pointer]

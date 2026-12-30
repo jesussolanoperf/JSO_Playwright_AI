@@ -1,0 +1,180 @@
+- generic [ref=f31e3]:
+  - banner [ref=f31e5]:
+    - link "Go to Notebook Product Homepage" [ref=f31e6] [cursor=pointer]:
+      - /url: https://notebook.google.com/
+      - img "Gemini Notebook logo" [ref=f31e7]
+    - navigation "Main navigation" [ref=f31e8]:
+      - list [ref=f31e9]:
+        - listitem [ref=f31e10]:
+          - link "Overview" [ref=f31e11] [cursor=pointer]:
+            - /url: /?gad_source=5&gad_campaignid=23904312439&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+        - listitem [ref=f31e12]:
+          - link "Plans" [ref=f31e13] [cursor=pointer]:
+            - /url: /plans?gad_source=5&gad_campaignid=23904312439&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+        - listitem [ref=f31e14]:
+          - link [ref=f31e15] [cursor=pointer]:
+            - /url: https://discord.gg/gemininotebook
+            - img "Discord link" [ref=f31e16]
+          - link [ref=f31e17] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/gemininotebook/
+            - img "Reddit link" [ref=f31e18]
+          - link [ref=f31e19] [cursor=pointer]:
+            - /url: https://x.com/gemini_notebook
+            - img "X link" [ref=f31e20]
+        - listitem [ref=f31e21]:
+          - link "Get the App" [ref=f31e22] [cursor=pointer]:
+            - /url: /app
+  - generic [ref=f31e23]:
+    - generic [ref=f31e29]:
+      - generic [ref=f31e30]:
+        - generic [ref=f31e31]: Your AI-powered research partner
+        - generic [ref=f31e32]: Understand anything
+        - generic [ref=f31e33]: Your research and thinking partner, grounded in the information you trust, built with the latest Gemini models.
+      - link "Try Gemini Notebook" [ref=f31e34] [cursor=pointer]:
+        - /url: https://notebook.google.com/?icid=home_maincta
+    - generic "How it works" [ref=f31e39]:
+      - generic [ref=f31e40]:
+        - generic [ref=f31e41]:
+          - generic [ref=f31e42]: How it works
+          - generic [ref=f31e43]: Gemini Notebook exists so you can use your notes more efficiently. Ask about anything. The responses you get will always be grounded in the information you provide.
+        - img "Depicting Gemini Notebook processing the content through different forms" [ref=f31e46]
+    - generic [ref=f31e48]:
+      - generic [ref=f31e50]:
+        - img "Audio Overviews" [ref=f31e52]
+        - img "Mind Maps" [ref=f31e54]
+        - img "Reports" [ref=f31e56]
+        - img "Flashcards" [ref=f31e58]
+        - img "Quizzes" [ref=f31e60]
+        - img "Video Overviews" [ref=f31e62]
+        - img "Data Tables" [ref=f31e64]
+        - img "Infographics" [ref=f31e66]
+        - img "Slide Decks" [ref=f31e68]
+      - generic [ref=f31e69]:
+        - generic [ref=f31e70]:
+          - heading "Audio Overviews" [level=2] [ref=f31e71]
+          - paragraph [ref=f31e72]: Hear a summary of your sources read aloud with interactive Audio Overviews.
+        - generic [ref=f31e74]:
+          - generic [ref=f31e75] [cursor=pointer]
+          - generic [ref=f31e77] [cursor=pointer]
+          - generic [ref=f31e78] [cursor=pointer]
+          - generic [ref=f31e79] [cursor=pointer]
+          - generic [ref=f31e80] [cursor=pointer]
+          - generic [ref=f31e81] [cursor=pointer]
+          - generic [ref=f31e82] [cursor=pointer]
+          - generic [ref=f31e83] [cursor=pointer]
+          - generic [ref=f31e84] [cursor=pointer]
+    - generic [ref=f31e86]:
+      - generic [ref=f31e87]:
+        - heading "Explore featured public notebooks" [level=1] [ref=f31e88]
+        - paragraph [ref=f31e89]: If you don't know where to start, try out one of these public notebooks. Ask questions, generate summaries, and get inspired to create your own.
+      - generic [ref=f31e91]:
+        - link "Robot icon Secrets of the Super Agers 17 sources View notebook" [ref=f31e92] [cursor=pointer]:
+          - /url: https://notebook.google.com/notebook/780a38ee-d0a6-4fb1-b255-aa03c8d67dce
+          - img "Robot icon" [ref=f31e94]
+          - generic [ref=f31e95]:
+            - heading "Secrets of the Super Agers" [level=2] [ref=f31e96]
+            - generic [ref=f31e97]:
+              - generic [ref=f31e98]: 17 sources
+              - generic "View notebook" [ref=f31e100]:
+                - img "Arrow forward up icon" [ref=f31e101]
+        - link "Smiley face icon How To Build A Life, from The Atlantic 46 sources View notebook" [ref=f31e102] [cursor=pointer]:
+          - /url: https://notebook.google.com/notebook/750a23df-fd98-4954-b9c4-71f16c3ee937
+          - img "Smiley face icon" [ref=f31e104]
+          - generic [ref=f31e105]:
+            - heading "How To Build A Life, from The Atlantic" [level=2] [ref=f31e106]
+            - generic [ref=f31e107]:
+              - generic [ref=f31e108]: 46 sources
+              - generic "View notebook" [ref=f31e110]:
+                - img "Arrow forward up icon" [ref=f31e111]
+        - 'link "Pencil icon William Shakespeare: The Complete Works 45 sources View notebook" [ref=f31e112] [cursor=pointer]':
+          - /url: https://notebook.google.com/notebook/19bde485-a9c1-4809-8884-e872b2b67b44
+          - img "Pencil icon" [ref=f31e114]
+          - generic [ref=f31e115]:
+            - 'heading "William Shakespeare: The Complete Works" [level=2] [ref=f31e116]'
+            - generic [ref=f31e117]:
+              - generic [ref=f31e118]: 45 sources
+              - generic "View notebook" [ref=f31e120]:
+                - img "Arrow forward up icon" [ref=f31e121]
+        - link "Money bill icon Earnings Reports For Top 50 Corporations 267 sources View notebook" [ref=f31e122] [cursor=pointer]:
+          - /url: https://notebook.google.com/notebook/e4ddc6f8-ada2-4aaa-b9dc-c3ff7c325bf8
+          - img "Money bill icon" [ref=f31e124]
+          - generic [ref=f31e125]:
+            - heading "Earnings Reports For Top 50 Corporations" [level=2] [ref=f31e126]
+            - generic [ref=f31e127]:
+              - generic [ref=f31e128]: 267 sources
+              - generic "View notebook" [ref=f31e130]:
+                - img "Arrow forward up icon" [ref=f31e131]
+    - generic [ref=f31e133]:
+      - generic [ref=f31e136]:
+        - generic [ref=f31e137]:
+          - heading "“Blew Our Minds.”" [level=2] [ref=f31e139]
+          - link "HardFork" [ref=f31e141] [cursor=pointer]:
+            - /url: https://www.youtube.com/watch?v=IPAPv6fWITM
+        - generic:
+          - generic:
+            - heading "“It’s one of the most compelling and completely flabbergasting demonstrations of AI’s potential yet.”" [level=2]
+          - generic:
+            - link "WSJ":
+              - /url: https://www.wsj.com/tech/ai/google-notebooklm-ai-podcast-deep-dive-audio-c30a06b3
+        - generic:
+          - generic:
+            - heading "“A beautiful way to walk through information space.”" [level=2]
+          - generic:
+            - link "The Verge":
+              - /url: https://podcasts.apple.com/us/podcast/the-chatbot-becomes-the-teacher/id430333725?i=1000670290037
+        - generic:
+          - generic:
+            - heading "“A glimpse into AI’s future in the workplace.”" [level=2]
+          - generic:
+            - link "Barron’s":
+              - /url: https://www.barrons.com/articles/google-notebooklm-deepdive-podcast-47225ecb
+      - generic [ref=f31e143]:
+        - generic [ref=f31e144] [cursor=pointer]
+        - generic [ref=f31e146] [cursor=pointer]
+        - generic [ref=f31e147] [cursor=pointer]
+        - generic [ref=f31e148] [cursor=pointer]
+    - generic "We value your privacy and never use your organization's data to train Gemini Notebook" [ref=f31e149]:
+      - generic [ref=f31e152]:
+        - generic [ref=f31e153]: We value your privacy and never use your organization's data to train Gemini Notebook
+        - generic [ref=f31e156]:
+          - text: As an organization or school, your data will stay private to you. When you use Gemini Notebook as an individual, your data is not used for training unless you share feedback.
+          - link "See more details here" [ref=f31e157] [cursor=pointer]:
+            - /url: https://support.google.com/gemininotebook/answer/16179536?sjid=6202054122524519860-NC
+          - text: .
+        - img "Privacy with Gemini Notebook" [ref=f31e159]
+    - generic [ref=f31e160]:
+      - heading "Want to learn more?" [level=2] [ref=f31e161]
+      - paragraph [ref=f31e162]: Here are some answers to common questions.
+      - generic [ref=f31e163]:
+        - button "Is Gemini Notebook the same product as NotebookLM?" [ref=f31e165] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e168]: expand_more
+        - button "What makes Gemini Notebook different from other AI-powered note-taking apps?" [ref=f31e170] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e173]: expand_more
+        - button "How will the integration with Gemini AI improve Gemini Notebook?" [ref=f31e175] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e178]: expand_more
+        - button "What are the main advantages of Gemini Notebook compared to other AI learning apps?" [ref=f31e180] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e183]: expand_more
+        - button "Can I use Gemini Notebook for creative projects like making a podcast?" [ref=f31e185] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e188]: expand_more
+        - button "What are the most effective ways to integrate Gemini Notebook into a daily productivity workflow?" [ref=f31e190] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e193]: expand_more
+        - button "Is my data privacy at risk with Gemini Notebook?" [ref=f31e195] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e198]: expand_more
+        - button "Who has access to the notes and data I store in Gemini Notebook?" [ref=f31e200] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e203]: expand_more
+        - button "What is Google's policy on data retention for my deleted notebooks in Gemini Notebook?" [ref=f31e205] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e208]: expand_more
+        - button "How do I report a result in Gemini Notebook that I believe creates a safety concern or is inappropriate?" [ref=f31e210] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e213]: expand_more
+        - button "If I find a bug or have a feature idea, how can I submit my feedback?" [ref=f31e215] [cursor=pointer]:
+          - img [aria-hidden] [ref=f31e218]: expand_more
+  - contentinfo [ref=f31e221]:
+    - link [ref=f31e222] [cursor=pointer]:
+      - /url: https://google.com
+      - img "Google" [ref=f31e223]
+    - navigation "Footer navigation" [ref=f31e224]:
+      - list [ref=f31e225]:
+        - listitem [ref=f31e226]:
+          - link "Privacy & Terms" [ref=f31e227] [cursor=pointer]:
+            - /url: https://policies.google.com/
+        - listitem

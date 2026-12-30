@@ -1,0 +1,153 @@
+- generic [active] [ref=f84e1]:
+  - banner [ref=f84e2]:
+    - generic [ref=f84e5]:
+      - link [ref=f84e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f84e9]
+      - list [ref=f84e12]:
+        - listitem [ref=f84e13]:
+          - link " Home" [ref=f84e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f84e15]: 
+            - text: Home
+        - listitem [ref=f84e16]:
+          - link " Products" [ref=f84e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f84e18]: 
+            - text: Products
+        - listitem [ref=f84e19]:
+          - link " Cart" [ref=f84e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f84e21]: 
+            - text: Cart
+        - listitem [ref=f84e22]:
+          - link " Signup / Login" [ref=f84e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f84e24]: 
+            - text: Signup / Login
+        - listitem [ref=f84e25]:
+          - link " Test Cases" [ref=f84e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f84e27]: 
+            - text: Test Cases
+        - listitem [ref=f84e28]:
+          - link " API Testing" [ref=f84e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f84e30]: 
+            - text: API Testing
+        - listitem [ref=f84e31]:
+          - link " Video Tutorials" [ref=f84e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f84e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f84e34]:
+          - link " Contact us" [ref=f84e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f84e36]: 
+            - text: Contact us
+  - generic [ref=f84e39]:
+    - generic [ref=f84e41]:
+      - heading "Category" [level=2] [ref=f84e42]
+      - generic [ref=f84e43]:
+        - heading [level=4] [ref=f84e46]:
+          - link " Women" [ref=f84e47] [cursor=pointer]:
+            - /url: "#Women"
+            - generic [ref=f84e48]: 
+            - text: Women
+        - heading [level=4] [ref=f84e52]:
+          - link " Men" [ref=f84e53] [cursor=pointer]:
+            - /url: "#Men"
+            - generic [ref=f84e54]: 
+            - text: Men
+        - heading [level=4] [ref=f84e58]:
+          - link " Kids" [ref=f84e59] [cursor=pointer]:
+            - /url: "#Kids"
+            - generic [ref=f84e60]: 
+            - text: Kids
+      - generic [ref=f84e62]:
+        - heading "Brands" [level=2] [ref=f84e63]
+        - list [ref=f84e65]:
+          - listitem [ref=f84e66]:
+            - link "(6) Polo" [ref=f84e67] [cursor=pointer]:
+              - /url: /brand_products/Polo
+              - generic [ref=f84e68]: (6)
+              - text: Polo
+          - listitem [ref=f84e69]:
+            - link "(5) H&M" [ref=f84e70] [cursor=pointer]:
+              - /url: /brand_products/H&M
+              - generic [ref=f84e71]: (5)
+              - text: H&M
+          - listitem [ref=f84e72]:
+            - link "(5) Madame" [ref=f84e73] [cursor=pointer]:
+              - /url: /brand_products/Madame
+              - generic [ref=f84e74]: (5)
+              - text: Madame
+          - listitem [ref=f84e75]:
+            - link "(3) Mast & Harbour" [ref=f84e76] [cursor=pointer]:
+              - /url: /brand_products/Mast & Harbour
+              - generic [ref=f84e77]: (3)
+              - text: Mast & Harbour
+          - listitem [ref=f84e78]:
+            - link "(4) Babyhug" [ref=f84e79] [cursor=pointer]:
+              - /url: /brand_products/Babyhug
+              - generic [ref=f84e80]: (4)
+              - text: Babyhug
+          - listitem [ref=f84e81]:
+            - link "(3) Allen Solly Junior" [ref=f84e82] [cursor=pointer]:
+              - /url: /brand_products/Allen Solly Junior
+              - generic [ref=f84e83]: (3)
+              - text: Allen Solly Junior
+          - listitem [ref=f84e84]:
+            - link "(3) Kookie Kids" [ref=f84e85] [cursor=pointer]:
+              - /url: /brand_products/Kookie Kids
+              - generic [ref=f84e86]: (3)
+              - text: Kookie Kids
+          - listitem [ref=f84e87]:
+            - link "(5) Biba" [ref=f84e88] [cursor=pointer]:
+              - /url: /brand_products/Biba
+              - generic [ref=f84e89]: (5)
+              - text: Biba
+    - generic [ref=f84e90]:
+      - generic [ref=f84e91]:
+        - img "ecommerce website products" [ref=f84e94]
+        - generic [ref=f84e96]:
+          - img "ecommerce website products" [ref=f84e97]
+          - heading "Blue Top" [level=2] [ref=f84e98]
+          - paragraph [ref=f84e99]: "Category: Women > Tops"
+          - img "ecommerce website products" [ref=f84e100]
+          - generic [ref=f84e101]:
+            - generic [ref=f84e102]: Rs. 500
+            - generic [ref=f84e103]: "Quantity:"
+            - spinbutton [ref=f84e104]: "1"
+            - button " Add to cart" [ref=f84e105] [cursor=pointer]:
+              - generic [ref=f84e106]: 
+              - text: Add to cart
+          - paragraph [ref=f84e107]: "Availability: In Stock"
+          - paragraph [ref=f84e108]: "Condition: New"
+          - paragraph [ref=f84e109]: "Brand: Polo"
+      - generic [ref=f84e110]:
+        - list [ref=f84e112]:
+          - listitem [ref=f84e113]:
+            - link "Write Your Review" [ref=f84e114]:
+              - /url: "#reviews"
+        - generic [ref=f84e116]:
+          - generic [ref=f84e117]:
+            - textbox "Your Name" [ref=f84e118]
+            - textbox "Email Address" [ref=f84e119]
+          - textbox "Add Review Here!" [ref=f84e120]
+          - button "Submit" [ref=f84e121] [cursor=pointer]
+  - insertion [ref=f84e123]:
+    - generic [ref=f84e126]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f84e128]: Discover more
+      - link "Allen Solly Junior" [ref=f84e129] [cursor=pointer]
+      - link "Kookie Kids apparel" [ref=f84e134] [cursor=pointer]
+      - link "Babyhug products" [ref=f84e139] [cursor=pointer]
+  - contentinfo [ref=f84e144]:
+    - generic [ref=f84e149]:
+      - heading "Subscription" [level=2] [ref=f84e150]
+      - generic [ref=f84e151]:
+        - textbox "Your email address" [ref=f84e152]
+        - button "" [ref=f84e153] [cursor=pointer]
+        - paragraph [ref=f84e155]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f84e159]: Copyright © 2021 All rights reserved
+  - text: 

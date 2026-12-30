@@ -1,0 +1,30 @@
+{
+  "name": "playwright_capstone",
+  "version": "1.0.0",
+  "description": "Production-ready Playwright TypeScript framework for Automation Exercise",
+  "main": "index.js",
+  "scripts": {
+    "test": "set TEST_ENV=qa && playwright test",
+    "test:headed": "set TEST_ENV=qa && playwright test --headed",
+    "test:qa": "set TEST_ENV=qa && playwright test",
+    "test:staging": "set TEST_ENV=staging && playwright test",
+    "test:prod": "set TEST_ENV=prod&& playwright test",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "playwright-html-reporter": "^0.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.0"
+  }
+}

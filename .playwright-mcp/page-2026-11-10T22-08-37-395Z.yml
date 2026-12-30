@@ -1,0 +1,912 @@
+- generic [active] [ref=f160e1]:
+  - banner [ref=f160e2]:
+    - generic [ref=f160e5]:
+      - link [ref=f160e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f160e9]
+      - list [ref=f160e12]:
+        - listitem [ref=f160e13]:
+          - link " Home" [ref=f160e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f160e15]: 
+            - text: Home
+        - listitem [ref=f160e16]:
+          - link " Products" [ref=f160e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f160e18]: 
+            - text: Products
+        - listitem [ref=f160e19]:
+          - link " Cart" [ref=f160e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f160e21]: 
+            - text: Cart
+        - listitem [ref=f160e22]:
+          - link " Signup / Login" [ref=f160e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f160e24]: 
+            - text: Signup / Login
+        - listitem [ref=f160e25]:
+          - link " Test Cases" [ref=f160e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f160e27]: 
+            - text: Test Cases
+        - listitem [ref=f160e28]:
+          - link " API Testing" [ref=f160e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f160e30]: 
+            - text: API Testing
+        - listitem [ref=f160e31]:
+          - link " Video Tutorials" [ref=f160e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f160e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f160e34]:
+          - link " Contact us" [ref=f160e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f160e36]: 
+            - text: Contact us
+  - generic [ref=f160e41]:
+    - list [ref=f160e42]:
+      - listitem [ref=f160e43] [cursor=pointer]
+      - listitem [ref=f160e44] [cursor=pointer]
+      - listitem [ref=f160e45] [cursor=pointer]
+    - generic [ref=f160e46]:
+      - generic:
+        - generic [ref=f160e47]:
+          - heading "AutomationExercise" [level=1] [ref=f160e48]
+          - heading "Full-Fledged practice website for Automation Engineers" [level=2] [ref=f160e49]
+          - paragraph [ref=f160e50]:
+            - text: All QA engineers can use this website for automation practice and API testing either they are at beginner or advance level. This is for everybody to help them brush up their automation skills.
+            - link "Automation practice website" [ref=f160e51] [cursor=pointer]
+          - link [ref=f160e55] [cursor=pointer]:
+            - /url: /test_cases
+            - button "Test Cases" [ref=f160e56]
+          - link [ref=f160e57] [cursor=pointer]:
+            - /url: /api_list
+            - button "APIs list for practice" [ref=f160e58]
+        - img "demo website for practice" [ref=f160e60]
+    - link "" [ref=f160e61] [cursor=pointer]:
+      - /url: "#slider-carousel"
+    - link "" [ref=f160e63] [cursor=pointer]:
+      - /url: "#slider-carousel"
+  - generic [ref=f160e67]:
+    - generic [ref=f160e69]:
+      - heading "Category" [level=2] [ref=f160e70]
+      - generic [ref=f160e71]:
+        - heading [level=4] [ref=f160e74]:
+          - link " Women" [ref=f160e75] [cursor=pointer]:
+            - /url: "#Women"
+            - generic [ref=f160e76]: 
+            - text: Women
+        - heading [level=4] [ref=f160e80]:
+          - link " Men" [ref=f160e81] [cursor=pointer]:
+            - /url: "#Men"
+            - generic [ref=f160e82]: 
+            - text: Men
+        - heading [level=4] [ref=f160e86]:
+          - link " Kids" [ref=f160e87] [cursor=pointer]:
+            - /url: "#Kids"
+            - generic [ref=f160e88]: 
+            - text: Kids
+      - insertion [ref=f160e91]:
+        - generic [ref=f160e94]:
+          - heading "These are topics related to the article that might interest you" [level=2] [ref=f160e96]: Discover more
+          - link "Automation practice website" [ref=f160e97] [cursor=pointer]
+          - link "Automation training platform" [ref=f160e102] [cursor=pointer]
+          - link "Automation skill development" [ref=f160e107] [cursor=pointer]
+          - link "Test automation tools" [ref=f160e112] [cursor=pointer]
+          - link "Test automation resources" [ref=f160e117] [cursor=pointer]
+          - link "Automation strategy consulting" [ref=f160e122] [cursor=pointer]
+          - link "Software testing tutorials" [ref=f160e127] [cursor=pointer]
+          - link "Source Robotics" [ref=f160e132] [cursor=pointer]
+      - generic [ref=f160e137]:
+        - heading "Brands" [level=2] [ref=f160e138]
+        - list [ref=f160e140]:
+          - listitem [ref=f160e141]:
+            - link "(6) Polo" [ref=f160e142] [cursor=pointer]:
+              - /url: /brand_products/Polo
+              - generic [ref=f160e143]: (6)
+              - text: Polo
+          - listitem [ref=f160e144]:
+            - link "(5) H&M" [ref=f160e145] [cursor=pointer]:
+              - /url: /brand_products/H&M
+              - generic [ref=f160e146]: (5)
+              - text: H&M
+          - listitem [ref=f160e147]:
+            - link "(5) Madame" [ref=f160e148] [cursor=pointer]:
+              - /url: /brand_products/Madame
+              - generic [ref=f160e149]: (5)
+              - text: Madame
+          - listitem [ref=f160e150]:
+            - link "(3) Mast & Harbour" [ref=f160e151] [cursor=pointer]:
+              - /url: /brand_products/Mast & Harbour
+              - generic [ref=f160e152]: (3)
+              - text: Mast & Harbour
+          - listitem [ref=f160e153]:
+            - link "(4) Babyhug" [ref=f160e154] [cursor=pointer]:
+              - /url: /brand_products/Babyhug
+              - generic [ref=f160e155]: (4)
+              - text: Babyhug
+          - listitem [ref=f160e156]:
+            - link "(3) Allen Solly Junior" [ref=f160e157] [cursor=pointer]:
+              - /url: /brand_products/Allen Solly Junior
+              - generic [ref=f160e158]: (3)
+              - text: Allen Solly Junior
+          - listitem [ref=f160e159]:
+            - link "(3) Kookie Kids" [ref=f160e160] [cursor=pointer]:
+              - /url: /brand_products/Kookie Kids
+              - generic [ref=f160e161]: (3)
+              - text: Kookie Kids
+          - listitem [ref=f160e162]:
+            - link "(5) Biba" [ref=f160e163] [cursor=pointer]:
+              - /url: /brand_products/Biba
+              - generic [ref=f160e164]: (5)
+              - text: Biba
+    - generic [ref=f160e165]:
+      - generic [ref=f160e166]:
+        - heading "Features Items" [level=2] [ref=f160e167]
+        - generic [ref=f160e169]:
+          - generic [ref=f160e170]:
+            - generic [ref=f160e171]:
+              - img "ecommerce website products" [ref=f160e172]
+              - heading "Rs. 500" [level=2] [ref=f160e173]
+              - paragraph [ref=f160e174]: Blue Top
+              - generic [ref=f160e175] [cursor=pointer]:
+                - generic [ref=f160e176]: 
+                - text: Add to cart
+            - generic [ref=f160e177]:
+              - heading "Rs. 500" [level=2] [ref=f160e178]
+              - paragraph [ref=f160e179]: Blue Top
+              - generic [ref=f160e180] [cursor=pointer]:
+                - generic [ref=f160e181]: 
+                - text: Add to cart
+          - list [ref=f160e183]:
+            - listitem [ref=f160e184]:
+              - link " View Product" [ref=f160e185] [cursor=pointer]:
+                - /url: /product_details/1
+                - generic [ref=f160e186]: 
+                - text: View Product
+        - generic [ref=f160e188]:
+          - generic [ref=f160e189]:
+            - generic [ref=f160e190]:
+              - img "ecommerce website products" [ref=f160e191]
+              - heading "Rs. 400" [level=2] [ref=f160e192]
+              - paragraph [ref=f160e193]:
+                - text: Men
+                - link "Tshirt" [ref=f160e194] [cursor=pointer]:
+                  - /url: "#"
+                - link "T-Shirts" [ref=f160e197] [cursor=pointer]
+              - generic [ref=f160e201] [cursor=pointer]:
+                - generic [ref=f160e202]: 
+                - text: Add to cart
+            - generic [ref=f160e203]:
+              - heading "Rs. 400" [level=2] [ref=f160e204]
+              - paragraph [ref=f160e205]: Men Tshirt
+              - generic [ref=f160e206] [cursor=pointer]:
+                - generic [ref=f160e207]: 
+                - text: Add to cart
+          - list [ref=f160e209]:
+            - listitem [ref=f160e210]:
+              - link " View Product" [ref=f160e211] [cursor=pointer]:
+                - /url: /product_details/2
+                - generic [ref=f160e212]: 
+                - text: View Product
+        - generic [ref=f160e214]:
+          - generic [ref=f160e215]:
+            - generic [ref=f160e216]:
+              - img "ecommerce website products" [ref=f160e217]
+              - heading "Rs. 1000" [level=2] [ref=f160e218]
+              - paragraph [ref=f160e219]:
+                - text: Sleeveless
+                - link "Dress" [ref=f160e220] [cursor=pointer]:
+                  - /url: "#"
+              - generic [ref=f160e223] [cursor=pointer]:
+                - generic [ref=f160e224]: 
+                - text: Add to cart
+            - generic [ref=f160e225]:
+              - heading "Rs. 1000" [level=2] [ref=f160e226]
+              - paragraph [ref=f160e227]: Sleeveless Dress
+              - generic [ref=f160e228] [cursor=pointer]:
+                - generic [ref=f160e229]: 
+                - text: Add to cart
+          - list [ref=f160e231]:
+            - listitem [ref=f160e232]:
+              - link " View Product" [ref=f160e233] [cursor=pointer]:
+                - /url: /product_details/3
+                - generic [ref=f160e234]: 
+                - text: View Product
+        - generic [ref=f160e236]:
+          - generic [ref=f160e237]:
+            - generic [ref=f160e238]:
+              - img "ecommerce website products" [ref=f160e239]
+              - heading "Rs. 1500" [level=2] [ref=f160e240]
+              - paragraph [ref=f160e241]: Stylish Dress
+              - generic [ref=f160e242] [cursor=pointer]:
+                - generic [ref=f160e243]: 
+                - text: Add to cart
+            - generic [ref=f160e244]:
+              - heading "Rs. 1500" [level=2] [ref=f160e245]
+              - paragraph [ref=f160e246]: Stylish Dress
+              - generic [ref=f160e247] [cursor=pointer]:
+                - generic [ref=f160e248]: 
+                - text: Add to cart
+          - list [ref=f160e250]:
+            - listitem [ref=f160e251]:
+              - link " View Product" [ref=f160e252] [cursor=pointer]:
+                - /url: /product_details/4
+                - generic [ref=f160e253]: 
+                - text: View Product
+        - generic [ref=f160e255]:
+          - generic [ref=f160e256]:
+            - generic [ref=f160e257]:
+              - img "ecommerce website products" [ref=f160e258]
+              - heading "Rs. 600" [level=2] [ref=f160e259]
+              - paragraph [ref=f160e260]: Winter Top
+              - generic [ref=f160e261] [cursor=pointer]:
+                - generic [ref=f160e262]: 
+                - text: Add to cart
+            - generic [ref=f160e263]:
+              - heading "Rs. 600" [level=2] [ref=f160e264]
+              - paragraph [ref=f160e265]: Winter Top
+              - generic [ref=f160e266] [cursor=pointer]:
+                - generic [ref=f160e267]: 
+                - text: Add to cart
+          - list [ref=f160e269]:
+            - listitem [ref=f160e270]:
+              - link " View Product" [ref=f160e271] [cursor=pointer]:
+                - /url: /product_details/5
+                - generic [ref=f160e272]: 
+                - text: View Product
+        - generic [ref=f160e274]:
+          - generic [ref=f160e275]:
+            - generic [ref=f160e276]:
+              - img "ecommerce website products" [ref=f160e277]
+              - heading "Rs. 400" [level=2] [ref=f160e278]
+              - paragraph [ref=f160e279]: Summer White Top
+              - generic [ref=f160e280] [cursor=pointer]:
+                - generic [ref=f160e281]: 
+                - text: Add to cart
+            - generic [ref=f160e282]:
+              - heading "Rs. 400" [level=2] [ref=f160e283]
+              - paragraph [ref=f160e284]: Summer White Top
+              - generic [ref=f160e285] [cursor=pointer]:
+                - generic [ref=f160e286]: 
+                - text: Add to cart
+          - list [ref=f160e288]:
+            - listitem [ref=f160e289]:
+              - link " View Product" [ref=f160e290] [cursor=pointer]:
+                - /url: /product_details/6
+                - generic [ref=f160e291]: 
+                - text: View Product
+        - generic [ref=f160e293]:
+          - generic [ref=f160e294]:
+            - generic [ref=f160e295]:
+              - img "ecommerce website products" [ref=f160e296]
+              - heading "Rs. 1000" [level=2] [ref=f160e297]
+              - paragraph [ref=f160e298]: Madame Top For Women
+              - generic [ref=f160e299] [cursor=pointer]:
+                - generic [ref=f160e300]: 
+                - text: Add to cart
+            - generic [ref=f160e301]:
+              - heading "Rs. 1000" [level=2] [ref=f160e302]
+              - paragraph [ref=f160e303]: Madame Top For Women
+              - generic [ref=f160e304] [cursor=pointer]:
+                - generic [ref=f160e305]: 
+                - text: Add to cart
+          - list [ref=f160e307]:
+            - listitem [ref=f160e308]:
+              - link " View Product" [ref=f160e309] [cursor=pointer]:
+                - /url: /product_details/7
+                - generic [ref=f160e310]: 
+                - text: View Product
+        - generic [ref=f160e312]:
+          - generic [ref=f160e313]:
+            - generic [ref=f160e314]:
+              - img "ecommerce website products" [ref=f160e315]
+              - heading "Rs. 700" [level=2] [ref=f160e316]
+              - paragraph [ref=f160e317]: Fancy Green Top
+              - generic [ref=f160e318] [cursor=pointer]:
+                - generic [ref=f160e319]: 
+                - text: Add to cart
+            - generic [ref=f160e320]:
+              - heading "Rs. 700" [level=2] [ref=f160e321]
+              - paragraph [ref=f160e322]: Fancy Green Top
+              - generic [ref=f160e323] [cursor=pointer]:
+                - generic [ref=f160e324]: 
+                - text: Add to cart
+          - list [ref=f160e326]:
+            - listitem [ref=f160e327]:
+              - link " View Product" [ref=f160e328] [cursor=pointer]:
+                - /url: /product_details/8
+                - generic [ref=f160e329]: 
+                - text: View Product
+        - generic [ref=f160e331]:
+          - generic [ref=f160e332]:
+            - generic [ref=f160e333]:
+              - img "ecommerce website products" [ref=f160e334]
+              - heading "Rs. 499" [level=2] [ref=f160e335]
+              - paragraph [ref=f160e336]: Sleeves Printed Top - White
+              - generic [ref=f160e337] [cursor=pointer]:
+                - generic [ref=f160e338]: 
+                - text: Add to cart
+            - generic [ref=f160e339]:
+              - heading "Rs. 499" [level=2] [ref=f160e340]
+              - paragraph [ref=f160e341]: Sleeves Printed Top - White
+              - generic [ref=f160e342] [cursor=pointer]:
+                - generic [ref=f160e343]: 
+                - text: Add to cart
+          - list [ref=f160e345]:
+            - listitem [ref=f160e346]:
+              - link " View Product" [ref=f160e347] [cursor=pointer]:
+                - /url: /product_details/11
+                - generic [ref=f160e348]: 
+                - text: View Product
+        - generic [ref=f160e350]:
+          - generic [ref=f160e351]:
+            - generic [ref=f160e352]:
+              - img "ecommerce website products" [ref=f160e353]
+              - heading "Rs. 359" [level=2] [ref=f160e354]
+              - paragraph [ref=f160e355]: Half Sleeves Top Schiffli Detailing - Pink
+              - generic [ref=f160e356] [cursor=pointer]:
+                - generic [ref=f160e357]: 
+                - text: Add to cart
+            - generic [ref=f160e358]:
+              - heading "Rs. 359" [level=2] [ref=f160e359]
+              - paragraph [ref=f160e360]: Half Sleeves Top Schiffli Detailing - Pink
+              - generic [ref=f160e361] [cursor=pointer]:
+                - generic [ref=f160e362]: 
+                - text: Add to cart
+          - list [ref=f160e364]:
+            - listitem [ref=f160e365]:
+              - link " View Product" [ref=f160e366] [cursor=pointer]:
+                - /url: /product_details/12
+                - generic [ref=f160e367]: 
+                - text: View Product
+        - generic [ref=f160e369]:
+          - generic [ref=f160e370]:
+            - generic [ref=f160e371]:
+              - img "ecommerce website products" [ref=f160e372]
+              - heading "Rs. 278" [level=2] [ref=f160e373]
+              - paragraph [ref=f160e374]: Frozen Tops For Kids
+              - generic [ref=f160e375] [cursor=pointer]:
+                - generic [ref=f160e376]: 
+                - text: Add to cart
+            - generic [ref=f160e377]:
+              - heading "Rs. 278" [level=2] [ref=f160e378]
+              - paragraph [ref=f160e379]: Frozen Tops For Kids
+              - generic [ref=f160e380] [cursor=pointer]:
+                - generic [ref=f160e381]: 
+                - text: Add to cart
+          - list [ref=f160e383]:
+            - listitem [ref=f160e384]:
+              - link " View Product" [ref=f160e385] [cursor=pointer]:
+                - /url: /product_details/13
+                - generic [ref=f160e386]: 
+                - text: View Product
+        - generic [ref=f160e388]:
+          - generic [ref=f160e389]:
+            - generic [ref=f160e390]:
+              - img "ecommerce website products" [ref=f160e391]
+              - heading "Rs. 679" [level=2] [ref=f160e392]
+              - paragraph [ref=f160e393]: Full Sleeves Top Cherry - Pink
+              - generic [ref=f160e394] [cursor=pointer]:
+                - generic [ref=f160e395]: 
+                - text: Add to cart
+            - generic [ref=f160e396]:
+              - heading "Rs. 679" [level=2] [ref=f160e397]
+              - paragraph [ref=f160e398]: Full Sleeves Top Cherry - Pink
+              - generic [ref=f160e399] [cursor=pointer]:
+                - generic [ref=f160e400]: 
+                - text: Add to cart
+          - list [ref=f160e402]:
+            - listitem [ref=f160e403]:
+              - link " View Product" [ref=f160e404] [cursor=pointer]:
+                - /url: /product_details/14
+                - generic [ref=f160e405]: 
+                - text: View Product
+        - generic [ref=f160e407]:
+          - generic [ref=f160e408]:
+            - generic [ref=f160e409]:
+              - img "ecommerce website products" [ref=f160e410]
+              - heading "Rs. 315" [level=2] [ref=f160e411]
+              - paragraph [ref=f160e412]: Printed Off Shoulder Top - White
+              - generic [ref=f160e413] [cursor=pointer]:
+                - generic [ref=f160e414]: 
+                - text: Add to cart
+            - generic [ref=f160e415]:
+              - heading "Rs. 315" [level=2] [ref=f160e416]
+              - paragraph [ref=f160e417]: Printed Off Shoulder Top - White
+              - generic [ref=f160e418] [cursor=pointer]:
+                - generic [ref=f160e419]: 
+                - text: Add to cart
+          - list [ref=f160e421]:
+            - listitem [ref=f160e422]:
+              - link " View Product" [ref=f160e423] [cursor=pointer]:
+                - /url: /product_details/15
+                - generic [ref=f160e424]: 
+                - text: View Product
+        - generic [ref=f160e426]:
+          - generic [ref=f160e427]:
+            - generic [ref=f160e428]:
+              - img "ecommerce website products" [ref=f160e429]
+              - heading "Rs. 478" [level=2] [ref=f160e430]
+              - paragraph [ref=f160e431]: Sleeves Top and Short - Blue & Pink
+              - generic [ref=f160e432] [cursor=pointer]:
+                - generic [ref=f160e433]: 
+                - text: Add to cart
+            - generic [ref=f160e434]:
+              - heading "Rs. 478" [level=2] [ref=f160e435]
+              - paragraph [ref=f160e436]: Sleeves Top and Short - Blue & Pink
+              - generic [ref=f160e437] [cursor=pointer]:
+                - generic [ref=f160e438]: 
+                - text: Add to cart
+          - list [ref=f160e440]:
+            - listitem [ref=f160e441]:
+              - link " View Product" [ref=f160e442] [cursor=pointer]:
+                - /url: /product_details/16
+                - generic [ref=f160e443]: 
+                - text: View Product
+        - generic [ref=f160e445]:
+          - generic [ref=f160e446]:
+            - generic [ref=f160e447]:
+              - img "ecommerce website products" [ref=f160e448]
+              - heading "Rs. 1200" [level=2] [ref=f160e449]
+              - paragraph [ref=f160e450]: Little Girls Mr. Panda Shirt
+              - generic [ref=f160e451] [cursor=pointer]:
+                - generic [ref=f160e452]: 
+                - text: Add to cart
+            - generic [ref=f160e453]:
+              - heading "Rs. 1200" [level=2] [ref=f160e454]
+              - paragraph [ref=f160e455]: Little Girls Mr. Panda Shirt
+              - generic [ref=f160e456] [cursor=pointer]:
+                - generic [ref=f160e457]: 
+                - text: Add to cart
+          - list [ref=f160e459]:
+            - listitem [ref=f160e460]:
+              - link " View Product" [ref=f160e461] [cursor=pointer]:
+                - /url: /product_details/18
+                - generic [ref=f160e462]: 
+                - text: View Product
+        - generic [ref=f160e464]:
+          - generic [ref=f160e465]:
+            - generic [ref=f160e466]:
+              - img "ecommerce website products" [ref=f160e467]
+              - heading "Rs. 1050" [level=2] [ref=f160e468]
+              - paragraph [ref=f160e469]: Sleeveless Unicorn Patch Gown - Pink
+              - generic [ref=f160e470] [cursor=pointer]:
+                - generic [ref=f160e471]: 
+                - text: Add to cart
+            - generic [ref=f160e472]:
+              - heading "Rs. 1050" [level=2] [ref=f160e473]
+              - paragraph [ref=f160e474]: Sleeveless Unicorn Patch Gown - Pink
+              - generic [ref=f160e475] [cursor=pointer]:
+                - generic [ref=f160e476]: 
+                - text: Add to cart
+          - list [ref=f160e478]:
+            - listitem [ref=f160e479]:
+              - link " View Product" [ref=f160e480] [cursor=pointer]:
+                - /url: /product_details/19
+                - generic [ref=f160e481]: 
+                - text: View Product
+        - generic [ref=f160e483]:
+          - generic [ref=f160e484]:
+            - generic [ref=f160e485]:
+              - img "ecommerce website products" [ref=f160e486]
+              - heading "Rs. 1190" [level=2] [ref=f160e487]
+              - paragraph [ref=f160e488]: Cotton Mull Embroidered Dress
+              - generic [ref=f160e489] [cursor=pointer]:
+                - generic [ref=f160e490]: 
+                - text: Add to cart
+            - generic [ref=f160e491]:
+              - heading "Rs. 1190" [level=2] [ref=f160e492]
+              - paragraph [ref=f160e493]: Cotton Mull Embroidered Dress
+              - generic [ref=f160e494] [cursor=pointer]:
+                - generic [ref=f160e495]: 
+                - text: Add to cart
+          - list [ref=f160e497]:
+            - listitem [ref=f160e498]:
+              - link " View Product" [ref=f160e499] [cursor=pointer]:
+                - /url: /product_details/20
+                - generic [ref=f160e500]: 
+                - text: View Product
+        - generic [ref=f160e502]:
+          - generic [ref=f160e503]:
+            - generic [ref=f160e504]:
+              - img "ecommerce website products" [ref=f160e505]
+              - heading "Rs. 1530" [level=2] [ref=f160e506]
+              - paragraph [ref=f160e507]: Blue Cotton Indie Mickey Dress
+              - generic [ref=f160e508] [cursor=pointer]:
+                - generic [ref=f160e509]: 
+                - text: Add to cart
+            - generic [ref=f160e510]:
+              - heading "Rs. 1530" [level=2] [ref=f160e511]
+              - paragraph [ref=f160e512]: Blue Cotton Indie Mickey Dress
+              - generic [ref=f160e513] [cursor=pointer]:
+                - generic [ref=f160e514]: 
+                - text: Add to cart
+          - list [ref=f160e516]:
+            - listitem [ref=f160e517]:
+              - link " View Product" [ref=f160e518] [cursor=pointer]:
+                - /url: /product_details/21
+                - generic [ref=f160e519]: 
+                - text: View Product
+        - generic [ref=f160e521]:
+          - generic [ref=f160e522]:
+            - generic [ref=f160e523]:
+              - img "ecommerce website products" [ref=f160e524]
+              - heading "Rs. 1600" [level=2] [ref=f160e525]
+              - paragraph [ref=f160e526]: Long Maxi Tulle Fancy Dress Up Outfits -Pink
+              - generic [ref=f160e527] [cursor=pointer]:
+                - generic [ref=f160e528]: 
+                - text: Add to cart
+            - generic [ref=f160e529]:
+              - heading "Rs. 1600" [level=2] [ref=f160e530]
+              - paragraph [ref=f160e531]: Long Maxi Tulle Fancy Dress Up Outfits -Pink
+              - generic [ref=f160e532] [cursor=pointer]:
+                - generic [ref=f160e533]: 
+                - text: Add to cart
+          - list [ref=f160e535]:
+            - listitem [ref=f160e536]:
+              - link " View Product" [ref=f160e537] [cursor=pointer]:
+                - /url: /product_details/22
+                - generic [ref=f160e538]: 
+                - text: View Product
+        - generic [ref=f160e540]:
+          - generic [ref=f160e541]:
+            - generic [ref=f160e542]:
+              - img "ecommerce website products" [ref=f160e543]
+              - heading "Rs. 1100" [level=2] [ref=f160e544]
+              - paragraph [ref=f160e545]: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi
+              - generic [ref=f160e546] [cursor=pointer]:
+                - generic [ref=f160e547]: 
+                - text: Add to cart
+            - generic [ref=f160e548]:
+              - heading "Rs. 1100" [level=2] [ref=f160e549]
+              - paragraph [ref=f160e550]: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi
+              - generic [ref=f160e551] [cursor=pointer]:
+                - generic [ref=f160e552]: 
+                - text: Add to cart
+          - list [ref=f160e554]:
+            - listitem [ref=f160e555]:
+              - link " View Product" [ref=f160e556] [cursor=pointer]:
+                - /url: /product_details/23
+                - generic [ref=f160e557]: 
+                - text: View Product
+        - generic [ref=f160e559]:
+          - generic [ref=f160e560]:
+            - generic [ref=f160e561]:
+              - img "ecommerce website products" [ref=f160e562]
+              - heading "Rs. 849" [level=2] [ref=f160e563]
+              - paragraph [ref=f160e564]: Colour Blocked Shirt – Sky Blue
+              - generic [ref=f160e565] [cursor=pointer]:
+                - generic [ref=f160e566]: 
+                - text: Add to cart
+            - generic [ref=f160e567]:
+              - heading "Rs. 849" [level=2] [ref=f160e568]
+              - paragraph [ref=f160e569]: Colour Blocked Shirt – Sky Blue
+              - generic [ref=f160e570] [cursor=pointer]:
+                - generic [ref=f160e571]: 
+                - text: Add to cart
+          - list [ref=f160e573]:
+            - listitem [ref=f160e574]:
+              - link " View Product" [ref=f160e575] [cursor=pointer]:
+                - /url: /product_details/24
+                - generic [ref=f160e576]: 
+                - text: View Product
+        - generic [ref=f160e578]:
+          - generic [ref=f160e579]:
+            - generic [ref=f160e580]:
+              - img "ecommerce website products" [ref=f160e581]
+              - heading "Rs. 1299" [level=2] [ref=f160e582]
+              - paragraph [ref=f160e583]:
+                - text: Pure Cotton V-Neck
+                - link "T-Shirt" [ref=f160e584] [cursor=pointer]:
+                  - /url: "#"
+              - generic [ref=f160e587] [cursor=pointer]:
+                - generic [ref=f160e588]: 
+                - text: Add to cart
+            - generic [ref=f160e589]:
+              - heading "Rs. 1299" [level=2] [ref=f160e590]
+              - paragraph [ref=f160e591]: Pure Cotton V-Neck T-Shirt
+              - generic [ref=f160e592] [cursor=pointer]:
+                - generic [ref=f160e593]: 
+                - text: Add to cart
+          - list [ref=f160e595]:
+            - listitem [ref=f160e596]:
+              - link " View Product" [ref=f160e597] [cursor=pointer]:
+                - /url: /product_details/28
+                - generic [ref=f160e598]: 
+                - text: View Product
+        - generic [ref=f160e600]:
+          - generic [ref=f160e601]:
+            - generic [ref=f160e602]:
+              - img "ecommerce website products" [ref=f160e603]
+              - heading "Rs. 1000" [level=2] [ref=f160e604]
+              - paragraph [ref=f160e605]: Green Side Placket Detail T-Shirt
+              - generic [ref=f160e606] [cursor=pointer]:
+                - generic [ref=f160e607]: 
+                - text: Add to cart
+            - generic [ref=f160e608]:
+              - heading "Rs. 1000" [level=2] [ref=f160e609]
+              - paragraph [ref=f160e610]: Green Side Placket Detail T-Shirt
+              - generic [ref=f160e611] [cursor=pointer]:
+                - generic [ref=f160e612]: 
+                - text: Add to cart
+          - list [ref=f160e614]:
+            - listitem [ref=f160e615]:
+              - link " View Product" [ref=f160e616] [cursor=pointer]:
+                - /url: /product_details/29
+                - generic [ref=f160e617]: 
+                - text: View Product
+        - generic [ref=f160e619]:
+          - generic [ref=f160e620]:
+            - generic [ref=f160e621]:
+              - img "ecommerce website products" [ref=f160e622]
+              - heading "Rs. 1500" [level=2] [ref=f160e623]
+              - paragraph [ref=f160e624]: Premium Polo T-Shirts
+              - generic [ref=f160e625] [cursor=pointer]:
+                - generic [ref=f160e626]: 
+                - text: Add to cart
+            - generic [ref=f160e627]:
+              - heading "Rs. 1500" [level=2] [ref=f160e628]
+              - paragraph [ref=f160e629]: Premium Polo T-Shirts
+              - generic [ref=f160e630] [cursor=pointer]:
+                - generic [ref=f160e631]: 
+                - text: Add to cart
+          - list [ref=f160e633]:
+            - listitem [ref=f160e634]:
+              - link " View Product" [ref=f160e635] [cursor=pointer]:
+                - /url: /product_details/30
+                - generic [ref=f160e636]: 
+                - text: View Product
+        - generic [ref=f160e638]:
+          - generic [ref=f160e639]:
+            - generic [ref=f160e640]:
+              - img "ecommerce website products" [ref=f160e641]
+              - heading "Rs. 850" [level=2] [ref=f160e642]
+              - paragraph [ref=f160e643]: Pure Cotton Neon Green Tshirt
+              - generic [ref=f160e644] [cursor=pointer]:
+                - generic [ref=f160e645]: 
+                - text: Add to cart
+            - generic [ref=f160e646]:
+              - heading "Rs. 850" [level=2] [ref=f160e647]
+              - paragraph [ref=f160e648]: Pure Cotton Neon Green Tshirt
+              - generic [ref=f160e649] [cursor=pointer]:
+                - generic [ref=f160e650]: 
+                - text: Add to cart
+          - list [ref=f160e652]:
+            - listitem [ref=f160e653]:
+              - link " View Product" [ref=f160e654] [cursor=pointer]:
+                - /url: /product_details/31
+                - generic [ref=f160e655]: 
+                - text: View Product
+        - generic [ref=f160e657]:
+          - generic [ref=f160e658]:
+            - generic [ref=f160e659]:
+              - img "ecommerce website products" [ref=f160e660]
+              - heading "Rs. 799" [level=2] [ref=f160e661]
+              - paragraph [ref=f160e662]: Soft Stretch Jeans
+              - generic [ref=f160e663] [cursor=pointer]:
+                - generic [ref=f160e664]: 
+                - text: Add to cart
+            - generic [ref=f160e665]:
+              - heading "Rs. 799" [level=2] [ref=f160e666]
+              - paragraph [ref=f160e667]: Soft Stretch Jeans
+              - generic [ref=f160e668] [cursor=pointer]:
+                - generic [ref=f160e669]: 
+                - text: Add to cart
+          - list [ref=f160e671]:
+            - listitem [ref=f160e672]:
+              - link " View Product" [ref=f160e673] [cursor=pointer]:
+                - /url: /product_details/33
+                - generic [ref=f160e674]: 
+                - text: View Product
+        - generic [ref=f160e676]:
+          - generic [ref=f160e677]:
+            - generic [ref=f160e678]:
+              - img "ecommerce website products" [ref=f160e679]
+              - heading "Rs. 1200" [level=2] [ref=f160e680]
+              - paragraph [ref=f160e681]: Regular Fit Straight Jeans
+              - generic [ref=f160e682] [cursor=pointer]:
+                - generic [ref=f160e683]: 
+                - text: Add to cart
+            - generic [ref=f160e684]:
+              - heading "Rs. 1200" [level=2] [ref=f160e685]
+              - paragraph [ref=f160e686]: Regular Fit Straight Jeans
+              - generic [ref=f160e687] [cursor=pointer]:
+                - generic [ref=f160e688]: 
+                - text: Add to cart
+          - list [ref=f160e690]:
+            - listitem [ref=f160e691]:
+              - link " View Product" [ref=f160e692] [cursor=pointer]:
+                - /url: /product_details/35
+                - generic [ref=f160e693]: 
+                - text: View Product
+        - generic [ref=f160e695]:
+          - generic [ref=f160e696]:
+            - generic [ref=f160e697]:
+              - img "ecommerce website products" [ref=f160e698]
+              - heading "Rs. 1400" [level=2] [ref=f160e699]
+              - paragraph [ref=f160e700]: Grunt Blue Slim Fit Jeans
+              - generic [ref=f160e701] [cursor=pointer]:
+                - generic [ref=f160e702]: 
+                - text: Add to cart
+            - generic [ref=f160e703]:
+              - heading "Rs. 1400" [level=2] [ref=f160e704]
+              - paragraph [ref=f160e705]: Grunt Blue Slim Fit Jeans
+              - generic [ref=f160e706] [cursor=pointer]:
+                - generic [ref=f160e707]: 
+                - text: Add to cart
+          - list [ref=f160e709]:
+            - listitem [ref=f160e710]:
+              - link " View Product" [ref=f160e711] [cursor=pointer]:
+                - /url: /product_details/37
+                - generic [ref=f160e712]: 
+                - text: View Product
+        - generic [ref=f160e714]:
+          - generic [ref=f160e715]:
+            - generic [ref=f160e716]:
+              - img "ecommerce website products" [ref=f160e717]
+              - heading "Rs. 2300" [level=2] [ref=f160e718]
+              - paragraph [ref=f160e719]: Rose Pink Embroidered Maxi Dress
+              - generic [ref=f160e720] [cursor=pointer]:
+                - generic [ref=f160e721]: 
+                - text: Add to cart
+            - generic [ref=f160e722]:
+              - heading "Rs. 2300" [level=2] [ref=f160e723]
+              - paragraph [ref=f160e724]: Rose Pink Embroidered Maxi Dress
+              - generic [ref=f160e725] [cursor=pointer]:
+                - generic [ref=f160e726]: 
+                - text: Add to cart
+          - list [ref=f160e728]:
+            - listitem [ref=f160e729]:
+              - link " View Product" [ref=f160e730] [cursor=pointer]:
+                - /url: /product_details/38
+                - generic [ref=f160e731]: 
+                - text: View Product
+        - generic [ref=f160e733]:
+          - generic [ref=f160e734]:
+            - generic [ref=f160e735]:
+              - img "ecommerce website products" [ref=f160e736]
+              - heading "Rs. 3000" [level=2] [ref=f160e737]
+              - paragraph [ref=f160e738]: Cotton Silk Hand Block Print Saree
+              - generic [ref=f160e739] [cursor=pointer]:
+                - generic [ref=f160e740]: 
+                - text: Add to cart
+            - generic [ref=f160e741]:
+              - heading "Rs. 3000" [level=2] [ref=f160e742]
+              - paragraph [ref=f160e743]: Cotton Silk Hand Block Print Saree
+              - generic [ref=f160e744] [cursor=pointer]:
+                - generic [ref=f160e745]: 
+                - text: Add to cart
+          - list [ref=f160e747]:
+            - listitem [ref=f160e748]:
+              - link " View Product" [ref=f160e749] [cursor=pointer]:
+                - /url: /product_details/39
+                - generic [ref=f160e750]: 
+                - text: View Product
+        - generic [ref=f160e752]:
+          - generic [ref=f160e753]:
+            - generic [ref=f160e754]:
+              - img "ecommerce website products" [ref=f160e755]
+              - heading "Rs. 3500" [level=2] [ref=f160e756]
+              - paragraph [ref=f160e757]: Rust Red Linen Saree
+              - generic [ref=f160e758] [cursor=pointer]:
+                - generic [ref=f160e759]: 
+                - text: Add to cart
+            - generic [ref=f160e760]:
+              - heading "Rs. 3500" [level=2] [ref=f160e761]
+              - paragraph [ref=f160e762]: Rust Red Linen Saree
+              - generic [ref=f160e763] [cursor=pointer]:
+                - generic [ref=f160e764]: 
+                - text: Add to cart
+          - list [ref=f160e766]:
+            - listitem [ref=f160e767]:
+              - link " View Product" [ref=f160e768] [cursor=pointer]:
+                - /url: /product_details/40
+                - generic [ref=f160e769]: 
+                - text: View Product
+        - generic [ref=f160e771]:
+          - generic [ref=f160e772]:
+            - generic [ref=f160e773]:
+              - img "ecommerce website products" [ref=f160e774]
+              - heading "Rs. 5000" [level=2] [ref=f160e775]
+              - paragraph [ref=f160e776]: Beautiful Peacock Blue Cotton Linen Saree
+              - generic [ref=f160e777] [cursor=pointer]:
+                - generic [ref=f160e778]: 
+                - text: Add to cart
+            - generic [ref=f160e779]:
+              - heading "Rs. 5000" [level=2] [ref=f160e780]
+              - paragraph [ref=f160e781]: Beautiful Peacock Blue Cotton Linen Saree
+              - generic [ref=f160e782] [cursor=pointer]:
+                - generic [ref=f160e783]: 
+                - text: Add to cart
+          - list [ref=f160e785]:
+            - listitem [ref=f160e786]:
+              - link " View Product" [ref=f160e787] [cursor=pointer]:
+                - /url: /product_details/41
+                - generic [ref=f160e788]: 
+                - text: View Product
+        - generic [ref=f160e790]:
+          - generic [ref=f160e791]:
+            - generic [ref=f160e792]:
+              - img "ecommerce website products" [ref=f160e793]
+              - heading "Rs. 1400" [level=2] [ref=f160e794]
+              - paragraph [ref=f160e795]: Lace Top For Women
+              - generic [ref=f160e796] [cursor=pointer]:
+                - generic [ref=f160e797]: 
+                - text: Add to cart
+            - generic [ref=f160e798]:
+              - heading "Rs. 1400" [level=2] [ref=f160e799]
+              - paragraph [ref=f160e800]: Lace Top For Women
+              - generic [ref=f160e801] [cursor=pointer]:
+                - generic [ref=f160e802]: 
+                - text: Add to cart
+          - list [ref=f160e804]:
+            - listitem [ref=f160e805]:
+              - link " View Product" [ref=f160e806] [cursor=pointer]:
+                - /url: /product_details/42
+                - generic [ref=f160e807]: 
+                - text: View Product
+        - generic [ref=f160e809]:
+          - generic [ref=f160e810]:
+            - generic [ref=f160e811]:
+              - img "ecommerce website products" [ref=f160e812]
+              - heading "Rs. 1389" [level=2] [ref=f160e813]
+              - paragraph [ref=f160e814]: GRAPHIC DESIGN MEN T SHIRT - BLUE
+              - generic [ref=f160e815] [cursor=pointer]:
+                - generic [ref=f160e816]: 
+                - text: Add to cart
+            - generic [ref=f160e817]:
+              - heading "Rs. 1389" [level=2] [ref=f160e818]
+              - paragraph [ref=f160e819]: GRAPHIC DESIGN MEN T SHIRT - BLUE
+              - generic [ref=f160e820] [cursor=pointer]:
+                - generic [ref=f160e821]: 
+                - text: Add to cart
+          - list [ref=f160e823]:
+            - listitem [ref=f160e824]:
+              - link " View Product" [ref=f160e825] [cursor=pointer]:
+                - /url: /product_details/43
+                - generic [ref=f160e826]: 
+                - text: View Product
+      - generic [ref=f160e827]:
+        - heading "recommended items" [level=2] [ref=f160e828]
+        - generic [ref=f160e829]:
+          - generic [ref=f160e830]:
+            - text:   
+            - generic:
+              - generic [ref=f160e834]:
+                - img "ecommerce website products" [ref=f160e835]
+                - heading "Rs. 1500" [level=2] [ref=f160e836]
+                - paragraph [ref=f160e837]: Stylish Dress
+                - generic [ref=f160e838] [cursor=pointer]:
+                  - generic [ref=f160e839]: 
+                  - text: Add to cart
+              - generic [ref=f160e843]:
+                - img "ecommerce website products" [ref=f160e844]
+                - heading "Rs. 600" [level=2] [ref=f160e845]
+                - paragraph [ref=f160e846]: Winter Top
+                - generic [ref=f160e847] [cursor=pointer]:
+                  - generic [ref=f160e848]: 
+                  - text: Add to cart
+              - generic [ref=f160e852]:
+                - img "ecommerce website products" [ref=f160e853]
+                - heading "Rs. 400" [level=2] [ref=f160e854]
+                - paragraph [ref=f160e855]: Summer White Top
+                - generic [ref=f160e856] [cursor=pointer]:
+                  - generic [ref=f160e857]: 
+                  - text: Add to cart
+          - link "" [ref=f160e858] [cursor=pointer]:
+            - /url: "#recommended-item-carousel"
+          - link "" [ref=f160e860] [cursor=pointer]:
+            - /url: "#recommended-item-carousel"
+  - insertion [ref=f160e863]
+  - contentinfo [ref=f160e865]:
+    - generic [ref=f160e870]:
+      - heading "Subscription" [level=2] [ref=f160e871]
+      - generic [ref=f160e872]:
+        - textbox "Your email address" [ref=f160e873]
+        - button "" [ref=f160e874] [cursor=pointer]
+        - paragraph [ref=f160e876]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f160e880]: Copyright © 2021 All rights reserved
+  - text: 

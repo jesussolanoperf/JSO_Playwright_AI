@@ -1,0 +1,95 @@
+- generic [ref=f83e1]:
+  - banner [ref=f83e2]:
+    - generic [ref=f83e5]:
+      - link [ref=f83e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f83e9]
+      - list [ref=f83e12]:
+        - listitem [ref=f83e13]:
+          - link " Home" [ref=f83e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f83e15]: 
+            - text: Home
+        - listitem [ref=f83e16]:
+          - link " Products" [ref=f83e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f83e18]: 
+            - text: Products
+        - listitem [ref=f83e19]:
+          - link " Cart" [ref=f83e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f83e21]: 
+            - text: Cart
+        - listitem [ref=f83e22]:
+          - link " Logout" [ref=f83e23] [cursor=pointer]:
+            - /url: /logout
+            - generic [ref=f83e24]: 
+            - text: Logout
+        - listitem [ref=f83e25]:
+          - link " Delete Account" [ref=f83e26] [cursor=pointer]:
+            - /url: /delete_account
+            - generic [ref=f83e27]: 
+            - text: Delete Account
+        - listitem [ref=f83e28]:
+          - link " Test Cases" [ref=f83e29] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f83e30]: 
+            - text: Test Cases
+        - listitem [ref=f83e31]:
+          - link " API Testing" [ref=f83e32] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f83e33]: 
+            - text: API Testing
+        - listitem [ref=f83e34]:
+          - link " Video Tutorials" [ref=f83e35] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f83e36]: 
+            - text: Video Tutorials
+        - listitem [ref=f83e37]:
+          - link " Contact us" [ref=f83e38] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f83e39]: 
+            - text: Contact us
+        - listitem [ref=f83e40]:
+          - generic [ref=f83e41]:
+            - generic [ref=f83e42]: 
+            - text: Logged in as Plan User
+  - generic [ref=f83e44]:
+    - list [ref=f83e46]:
+      - listitem [ref=f83e47]:
+        - link "Home" [ref=f83e48] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f83e49]: Payment
+    - heading "Payment" [level=2] [ref=f83e51]
+    - generic [ref=f83e55]:
+      - generic:
+        - generic [ref=f83e56]:
+          - generic [ref=f83e57]: Name on Card
+          - textbox [ref=f83e58]: Plan User
+        - generic [ref=f83e59]:
+          - generic [ref=f83e60]: Card Number
+          - textbox [ref=f83e61]: "4111111111111111"
+        - generic:
+          - generic [ref=f83e62]:
+            - generic [ref=f83e63]: CVC
+            - textbox "ex. 311" [ref=f83e64]: "123"
+          - generic [ref=f83e65]:
+            - generic [ref=f83e66]: Expiration
+            - textbox "MM" [ref=f83e67]: "12"
+          - textbox "YYYY" [active] [ref=f83e70]: "2030"
+        - button "Pay and Confirm Order" [ref=f83e72] [cursor=pointer]
+  - contentinfo [ref=f83e74]:
+    - generic [ref=f83e79]:
+      - heading "Subscription" [level=2] [ref=f83e80]
+      - generic [ref=f83e81]:
+        - textbox "Your email address" [ref=f83e82]
+        - button "" [ref=f83e83] [cursor=pointer]
+        - paragraph [ref=f83e85]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f83e89]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=f83e91]:
+    - generic [ref=f83e94]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f83e96]: Discover more
+      - link "Secure payment processing" [ref=f83e97] [cursor=pointer]
+      - link "Payment gateway integration" [ref=f83e102] [cursor=pointer]
+      - link "Credit card validation" [ref=f83e107] [cursor=pointer]

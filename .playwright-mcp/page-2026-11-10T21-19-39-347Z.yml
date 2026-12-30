@@ -1,0 +1,76 @@
+- generic [active] [ref=f76e1]:
+  - banner [ref=f76e2]:
+    - generic [ref=f76e5]:
+      - link [ref=f76e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f76e9]
+      - list [ref=f76e12]:
+        - listitem [ref=f76e13]:
+          - link " Home" [ref=f76e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f76e15]: 
+            - text: Home
+        - listitem [ref=f76e16]:
+          - link " Products" [ref=f76e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f76e18]: 
+            - text: Products
+        - listitem [ref=f76e19]:
+          - link " Cart" [ref=f76e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f76e21]: 
+            - text: Cart
+        - listitem [ref=f76e22]:
+          - link " Signup / Login" [ref=f76e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f76e24]: 
+            - text: Signup / Login
+        - listitem [ref=f76e25]:
+          - link " Test Cases" [ref=f76e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f76e27]: 
+            - text: Test Cases
+        - listitem [ref=f76e28]:
+          - link " API Testing" [ref=f76e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f76e30]: 
+            - text: API Testing
+        - listitem [ref=f76e31]:
+          - link " Video Tutorials" [ref=f76e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f76e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f76e34]:
+          - link " Contact us" [ref=f76e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f76e36]: 
+            - text: Contact us
+  - generic [ref=f76e39]:
+    - generic [ref=f76e41]:
+      - heading "Login to your account" [level=2] [ref=f76e42]
+      - generic [ref=f76e43]:
+        - textbox "Email Address" [ref=f76e44]
+        - textbox "Password" [ref=f76e45]
+        - button "Login" [ref=f76e46] [cursor=pointer]
+    - heading "OR" [level=2] [ref=f76e48]
+    - generic [ref=f76e50]:
+      - heading "New User Signup!" [level=2] [ref=f76e51]
+      - generic [ref=f76e52]:
+        - textbox "Name" [ref=f76e53]
+        - textbox "Email Address" [ref=f76e54]
+        - button "Signup" [ref=f76e55] [cursor=pointer]
+  - contentinfo [ref=f76e56]:
+    - generic [ref=f76e61]:
+      - heading "Subscription" [level=2] [ref=f76e62]
+      - generic [ref=f76e63]:
+        - textbox "Your email address" [ref=f76e64]
+        - button "" [ref=f76e65] [cursor=pointer]
+        - paragraph [ref=f76e67]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f76e71]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=f76e73]:
+    - generic [ref=f76e76]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f76e78]: Discover more
+      - link "Secure Login Solutions" [ref=f76e79] [cursor=pointer]
+      - link "User Authentication Services" [ref=f76e84] [cursor=pointer]
+      - link "Software Testing Tools" [ref=f76e89] [cursor=pointer]

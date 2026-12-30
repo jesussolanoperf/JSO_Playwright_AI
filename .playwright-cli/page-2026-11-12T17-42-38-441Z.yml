@@ -1,0 +1,74 @@
+- generic [active] [ref=f56e1]:
+  - banner [ref=f56e2]:
+    - generic [ref=f56e5]:
+      - link [ref=f56e8] [cursor=pointer]:
+        - /url: /
+        - img "Automation Exercise website" [ref=f56e9]
+      - list [ref=f56e12]:
+        - listitem [ref=f56e13]:
+          - link " Home" [ref=f56e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f56e15]: 
+            - text: Home
+        - listitem [ref=f56e16]:
+          - link " Products" [ref=f56e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f56e18]: 
+            - text: Products
+        - listitem [ref=f56e19]:
+          - link " Cart" [ref=f56e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f56e21]: 
+            - text: Cart
+        - listitem [ref=f56e22]:
+          - link " Signup / Login" [ref=f56e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f56e24]: 
+            - text: Signup / Login
+        - listitem [ref=f56e25]:
+          - link " Test Cases" [ref=f56e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f56e27]: 
+            - text: Test Cases
+        - listitem [ref=f56e28]:
+          - link " API Testing" [ref=f56e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f56e30]: 
+            - text: API Testing
+        - listitem [ref=f56e31]:
+          - link " Video Tutorials" [ref=f56e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f56e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f56e34]:
+          - link " Contact us" [ref=f56e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f56e36]: 
+            - text: Contact us
+  - generic [ref=f56e40]:
+    - heading "Account Created!" [level=2] [ref=f56e41]
+    - paragraph [ref=f56e42]:
+      - text: Congratulations! Your new account has been successfully created!
+      - link "Account creation service" [ref=f56e43] [cursor=pointer]
+    - paragraph [ref=f56e47]:
+      - text: You can now take advantage of member privileges to enhance your online
+      - link "shopping" [ref=f56e48] [cursor=pointer]:
+        - /url: "#"
+      - text: experience with us.
+    - link "Continue" [ref=f56e52] [cursor=pointer]:
+      - /url: /
+  - contentinfo [ref=f56e53]:
+    - generic [ref=f56e58]:
+      - heading "Subscription" [level=2] [ref=f56e59]
+      - generic [ref=f56e60]:
+        - textbox "Your email address" [ref=f56e61]
+        - button "" [ref=f56e62] [cursor=pointer]
+        - paragraph [ref=f56e64]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f56e68]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=f56e70]:
+    - generic [ref=f56e73]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f56e75]: Discover more
+      - link "Account creation service" [ref=f56e76] [cursor=pointer]
+      - link "Member privileges program" [ref=f56e81] [cursor=pointer]
+      - link "Automation software tools" [ref=f56e86] [cursor=pointer]

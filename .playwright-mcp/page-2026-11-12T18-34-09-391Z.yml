@@ -1,0 +1,138 @@
+- generic [active] [ref=f93e1]:
+  - banner [ref=f93e2]:
+    - generic [ref=f93e5]:
+      - link [ref=f93e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f93e9]
+      - list [ref=f93e12]:
+        - listitem [ref=f93e13]:
+          - link " Home" [ref=f93e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f93e15]: 
+            - text: Home
+        - listitem [ref=f93e16]:
+          - link " Products" [ref=f93e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f93e18]: 
+            - text: Products
+        - listitem [ref=f93e19]:
+          - link " Cart" [ref=f93e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f93e21]: 
+            - text: Cart
+        - listitem [ref=f93e22]:
+          - link " Logout" [ref=f93e23] [cursor=pointer]:
+            - /url: /logout
+            - generic [ref=f93e24]: 
+            - text: Logout
+        - listitem [ref=f93e25]:
+          - link " Delete Account" [ref=f93e26] [cursor=pointer]:
+            - /url: /delete_account
+            - generic [ref=f93e27]: 
+            - text: Delete Account
+        - listitem [ref=f93e28]:
+          - link " Test Cases" [ref=f93e29] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f93e30]: 
+            - text: Test Cases
+        - listitem [ref=f93e31]:
+          - link " API Testing" [ref=f93e32] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f93e33]: 
+            - text: API Testing
+        - listitem [ref=f93e34]:
+          - link " Video Tutorials" [ref=f93e35] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f93e36]: 
+            - text: Video Tutorials
+        - listitem [ref=f93e37]:
+          - link " Contact us" [ref=f93e38] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f93e39]: 
+            - text: Contact us
+        - listitem [ref=f93e40]:
+          - generic [ref=f93e41]:
+            - generic [ref=f93e42]: 
+            - text: Logged in as pw-user-1762970895001
+  - generic [ref=f93e44]:
+    - list [ref=f93e46]:
+      - listitem [ref=f93e47]:
+        - link "Home" [ref=f93e48] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f93e49]: Checkout
+    - heading "Address Details" [level=2] [ref=f93e51]
+    - generic [ref=f93e53]:
+      - list [ref=f93e55]:
+        - listitem [ref=f93e56]:
+          - heading "Your delivery address" [level=3] [ref=f93e57]
+        - listitem [ref=f93e58]: Mr. Playwright User
+        - listitem
+        - listitem [ref=f93e59]: 123 Test Street
+        - listitem
+        - listitem [ref=f93e60]: Toronto Ontario M5V2T6
+        - listitem [ref=f93e61]: Canada
+        - listitem [ref=f93e62]: "1234567890"
+      - list [ref=f93e64]:
+        - listitem [ref=f93e65]:
+          - heading "Your billing address" [level=3] [ref=f93e66]
+        - listitem [ref=f93e67]: Mr. Playwright User
+        - listitem
+        - listitem [ref=f93e68]: 123 Test Street
+        - listitem
+        - listitem [ref=f93e69]: Toronto Ontario M5V2T6
+        - listitem [ref=f93e70]: Canada
+        - listitem [ref=f93e71]: "1234567890"
+    - heading "Review Your Order" [level=2] [ref=f93e73]
+    - table [ref=f93e75]:
+      - rowgroup [ref=f93e76]:
+        - row [ref=f93e77]:
+          - cell "Item" [ref=f93e78]
+          - cell "Description" [ref=f93e79]
+          - cell "Price" [ref=f93e80]
+          - cell "Quantity" [ref=f93e81]
+          - cell "Total" [ref=f93e82]
+          - cell [ref=f93e83]
+      - rowgroup [ref=f93e84]:
+        - row [ref=f93e85]:
+          - cell [ref=f93e86]:
+            - link [ref=f93e87] [cursor=pointer]:
+              - /url: ""
+              - img "Product Image" [ref=f93e88]
+          - cell [ref=f93e89]:
+            - heading [level=4] [ref=f93e90]:
+              - link "Blue Top" [ref=f93e91] [cursor=pointer]:
+                - /url: /product_details/1
+            - paragraph [ref=f93e92]: Women > Tops
+          - cell [ref=f93e93]:
+            - paragraph [ref=f93e94]: Rs. 500
+          - cell [ref=f93e95]:
+            - button "1" [ref=f93e96] [cursor=pointer]
+          - cell [ref=f93e97]:
+            - paragraph [ref=f93e98]: Rs. 500
+        - row [ref=f93e99]:
+          - cell [ref=f93e100]
+          - cell [ref=f93e101]
+          - cell [ref=f93e102]:
+            - heading "Total Amount" [level=4] [ref=f93e103]
+          - cell [ref=f93e104]:
+            - paragraph [ref=f93e105]: Rs. 500
+    - generic [ref=f93e106]:
+      - generic [ref=f93e107]: If you would like to add a comment about your order, please write it in the field below.
+      - textbox [ref=f93e108]
+    - link "Place Order" [ref=f93e110] [cursor=pointer]:
+      - /url: /payment
+  - insertion [ref=f93e112]:
+    - generic [ref=f93e115]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f93e117]: Discover more
+      - link "API testing tools" [ref=f93e118] [cursor=pointer]
+      - link "Test case management" [ref=f93e123] [cursor=pointer]
+      - link "Video tutorial subscription" [ref=f93e128] [cursor=pointer]
+  - contentinfo [ref=f93e133]:
+    - generic [ref=f93e138]:
+      - heading "Subscription" [level=2] [ref=f93e139]
+      - generic [ref=f93e140]:
+        - textbox "Your email address" [ref=f93e141]
+        - button "" [ref=f93e142] [cursor=pointer]
+        - paragraph [ref=f93e144]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f93e148]: Copyright © 2021 All rights reserved
+  - text: 

@@ -1,0 +1,117 @@
+- generic [active] [ref=f11e1]:
+  - banner [ref=f11e2]:
+    - generic [ref=f11e5]:
+      - link [ref=f11e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f11e9]
+      - list [ref=f11e12]:
+        - listitem [ref=f11e13]:
+          - link " Home" [ref=f11e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f11e15]: 
+            - text: Home
+        - listitem [ref=f11e16]:
+          - link " Products" [ref=f11e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f11e18]: 
+            - text: Products
+        - listitem [ref=f11e19]:
+          - link " Cart" [ref=f11e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f11e21]: 
+            - text: Cart
+        - listitem [ref=f11e22]:
+          - link " Signup / Login" [ref=f11e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f11e24]: 
+            - text: Signup / Login
+        - listitem [ref=f11e25]:
+          - link " Test Cases" [ref=f11e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f11e27]: 
+            - text: Test Cases
+        - listitem [ref=f11e28]:
+          - link " API Testing" [ref=f11e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f11e30]: 
+            - text: API Testing
+        - listitem [ref=f11e31]:
+          - link " Video Tutorials" [ref=f11e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f11e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f11e34]:
+          - link " Contact us" [ref=f11e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f11e36]: 
+            - text: Contact us
+  - generic [ref=f11e37]:
+    - heading [level=2] [ref=f11e41]:
+      - text: Contact
+      - strong [ref=f11e42]: Us
+    - insertion [ref=f11e44]:
+      - iframe [ref=f11e46]:
+        - generic [ref=f14e1]:
+          - generic [ref=f14e6]:
+            - link [ref=f14e7] [cursor=pointer]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=9&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+            - generic [ref=f14e10]:
+              - generic [ref=f14e13]:
+                - link "Datos, visualizados." [ref=f14e17] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=0&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+                - link "Simplifica los detalles con una infografía bien fundamentada, clara y fácil de seguir." [ref=f14e21] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=7&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+                  - text: Simplifica los detalles con unainfografía bien fundamentada, clara yfácil de seguir.
+              - generic [ref=f14e24]:
+                - link:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=8&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+                - link "Gemini Notebook" [ref=f14e26] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=1&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+                - link "Más información" [ref=f14e28] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=8&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+                - link [ref=f14e29] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CeO3v6sf8asLRJbvi1d8P3P2A8QTG28zkigGUsKSgiRam4sLTgyoQASD9tJ6VAWDlg4CAlBagAceVwb8-yAEJqAMByAPLBKoE7AFP0ASTrp93Cg54JgIDX9I8diaqcYjO3gId2Tbt-9WHqJl9GpYO_vxLiby4BdwZBEuOgAnUysrARL9dCcouXEYlRB04EVnfMIoPj1mI4ErUiX4_GqvgxKBhsehMjTgzAVp7KeKxPGicNFSPSJbjsPs0EXalaPnLDwrx2qyMfVCQXHlmhpo3GLRXjJDIs6i3-A3j60IP4HlaU4haF7h3Br98Yl34qx2exI2hx5u67v-TADJG8WKyeHaEY-6k57hNmeBxrM_HCXM8bPrOpHYM2eFR9ZjRaOxK6q-GoLme0OEx_dZYz57H3yfQZU15PcAEu6Dq1vkFiAX3uLuGWaAGLoAHx82RnxmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WK3N6Yv6j5gDYAGxCXm51WZOnLf6gAoBmAsByAsBgAwBogxbKgYKBPbysQJiFwoVY29tLmdvb2dsZS5Ob3RlYm9va0xNajAKLmNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmxhYnMubGFuZ3VhZ2UudGFpbHdpbmR4AYgBAZABAaoNAk1YyA0B6g0TCKHx7ov6j5gDFTtx9QUd3D4gTvANAogOCbAO97GKmRnYEwzQFQGYFgHKFgIKAPgWAYAXAbIXBBgBUAa6FwI4AbIYCRIC6FgYLiIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE&num=1&cid=CAQSoAIAogo4dZQO27jPDbxZrfq9sGot5lY789bhOq2f0JnWPthmGDNLkPLntbJo1pkshXKQiuQtbBv517cmyB_-OU40YobCb7A1XoCsox7s60VWEpz29wrGIxLyUH0oXp_xaYvGCpakLDxxWbZqj8ZN_f-LpNunZwhCjoEll250ua4FJ2ArobRjdC2AAzf1a4KHyHmewM0YWS3df-FTNm7IND82d3FQNTHv4bs0Ns8kHIMJMyM8bTh_kdbQ1ofH65FGnm-vSZeiURI7DY_GokNyi1s5GYtlW_8Kkg7xk87-114wDribBygG2k7FAoDIn8iiqOuAmG7ztoR5tu2V8z4P-G9AF9oPbJ5d18CJIeD49xhgCqC9FoF4Jpo_Vn0fpJLYjQIYAQ&sig=AOD64_3_we3r1RNJMOmm4_-CEgqfcr-OGQ&rf=1&nb=8&adurl=https://notebook.google/%3Fgad_source%3D5%26gad_campaignid%3D23904312439%26gclid%3DEAIaIQobChMIwu7ui_qPmAMVO3H1BR3cPiBOEAEYASAAEgJp8_D_BwE
+          - generic [ref=f14e39] [cursor=pointer]
+          - button [ref=f14e44] [cursor=pointer]
+          - iframe
+    - generic [ref=f11e47]:
+      - generic [ref=f11e49]:
+        - generic [ref=f11e50]: "Note: Below contact form is for testing purpose."
+        - heading "Get In Touch" [level=2] [ref=f11e51]
+        - generic [ref=f11e53]:
+          - textbox "Name" [ref=f11e55]
+          - textbox "Email" [ref=f11e57]
+          - textbox "Subject" [ref=f11e59]
+          - textbox "Your Message Here" [ref=f11e61]
+          - button "Choose File" [ref=f11e63]
+          - button "Submit" [ref=f11e65] [cursor=pointer]
+      - generic [ref=f11e67]:
+        - heading "Feedback For Us" [level=2] [ref=f11e68]
+        - generic [ref=f11e69]:
+          - paragraph [ref=f11e70]:
+            - text: We really appreciate your response to our website.
+            - link "Compare Broadband" [ref=f11e71] [cursor=pointer]
+          - paragraph [ref=f11e75]:
+            - text: Kindly share your feedback with us at
+            - link "feedback@automationexercise.com" [ref=f11e76] [cursor=pointer]:
+              - /url: mailto:feedback@automationexercise.com
+            - text: .
+          - paragraph [ref=f11e77]: If you have any suggestion areas or improvements, do let us know. We will definitely work on it.
+          - paragraph [ref=f11e78]: Thank you
+  - insertion [ref=f11e80]:
+    - generic [ref=f11e83]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f11e85]: Discover more
+      - link "Try Cloud Tools" [ref=f11e86] [cursor=pointer]
+      - link "Try Dev Tools" [ref=f11e91] [cursor=pointer]
+      - link "Learn to Code" [ref=f11e96] [cursor=pointer]
+  - contentinfo [ref=f11e101]:
+    - generic [ref=f11e106]:
+      - heading "Subscription" [level=2] [ref=f11e107]
+      - generic [ref=f11e108]:
+        - textbox "Your email address" [ref=f11e109]
+        - button "" [ref=f11e110] [cursor=pointer]
+        - paragraph [ref=f11e112]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f11e116]:
+      - text: Copyright © 2021 All rights reserved
+      - link "File a Trademark" [ref=f11e117] [cursor=pointer]
+  - text: 

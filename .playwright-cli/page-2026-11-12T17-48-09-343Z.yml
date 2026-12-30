@@ -1,0 +1,105 @@
+- generic [active] [ref=f78e1]:
+  - banner [ref=f78e2]:
+    - generic [ref=f78e5]:
+      - link [ref=f78e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f78e9]
+      - list [ref=f78e12]:
+        - listitem [ref=f78e13]:
+          - link " Home" [ref=f78e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f78e15]: 
+            - text: Home
+        - listitem [ref=f78e16]:
+          - link " Products" [ref=f78e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f78e18]: 
+            - text: Products
+        - listitem [ref=f78e19]:
+          - link " Cart" [ref=f78e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f78e21]: 
+            - text: Cart
+        - listitem [ref=f78e22]:
+          - link " Logout" [ref=f78e23] [cursor=pointer]:
+            - /url: /logout
+            - generic [ref=f78e24]: 
+            - text: Logout
+        - listitem [ref=f78e25]:
+          - link " Delete Account" [ref=f78e26] [cursor=pointer]:
+            - /url: /delete_account
+            - generic [ref=f78e27]: 
+            - text: Delete Account
+        - listitem [ref=f78e28]:
+          - link " Test Cases" [ref=f78e29] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f78e30]: 
+            - text: Test Cases
+        - listitem [ref=f78e31]:
+          - link " API Testing" [ref=f78e32] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f78e33]: 
+            - text: API Testing
+        - listitem [ref=f78e34]:
+          - link " Video Tutorials" [ref=f78e35] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f78e36]: 
+            - text: Video Tutorials
+        - listitem [ref=f78e37]:
+          - link " Contact us" [ref=f78e38] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f78e39]: 
+            - text: Contact us
+        - listitem [ref=f78e40]:
+          - generic [ref=f78e41]:
+            - generic [ref=f78e42]: 
+            - text: Logged in as Checkout Fresh User
+  - generic [ref=f78e44]:
+    - list [ref=f78e46]:
+      - listitem [ref=f78e47]:
+        - link "Home" [ref=f78e48] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f78e49]: Shopping Cart
+    - generic [ref=f78e50]: Proceed To Checkout
+    - table [ref=f78e56]:
+      - rowgroup [ref=f78e57]:
+        - row [ref=f78e58]:
+          - cell "Item" [ref=f78e59]
+          - cell "Description" [ref=f78e60]
+          - cell "Price" [ref=f78e61]
+          - cell "Quantity" [ref=f78e62]
+          - cell "Total" [ref=f78e63]
+          - cell [ref=f78e64]
+      - rowgroup [ref=f78e65]:
+        - row [ref=f78e66]:
+          - cell [ref=f78e67]:
+            - link [ref=f78e68] [cursor=pointer]:
+              - /url: ""
+              - img "Product Image" [ref=f78e69]
+          - cell [ref=f78e70]:
+            - heading [level=4] [ref=f78e71]:
+              - link "Blue Top" [ref=f78e72] [cursor=pointer]:
+                - /url: /product_details/1
+            - paragraph [ref=f78e73]: Women > Tops
+          - cell [ref=f78e74]:
+            - paragraph [ref=f78e75]: Rs. 500
+          - cell [ref=f78e76]:
+            - button "1" [ref=f78e77] [cursor=pointer]
+          - cell [ref=f78e78]:
+            - paragraph [ref=f78e79]: Rs. 500
+          - cell "" [ref=f78e80]
+  - contentinfo [ref=f78e83]:
+    - generic [ref=f78e88]:
+      - heading "Subscription" [level=2] [ref=f78e89]
+      - generic [ref=f78e90]:
+        - textbox "Your email address" [ref=f78e91]
+        - button "" [ref=f78e92] [cursor=pointer]
+        - paragraph [ref=f78e94]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f78e98]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=f78e100]:
+    - generic [ref=f78e103]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f78e105]: Discover more
+      - link "Product subscription service" [ref=f78e106] [cursor=pointer]
+      - link "Online product catalog" [ref=f78e111] [cursor=pointer]
+      - link "Product comparison tool" [ref=f78e116] [cursor=pointer]

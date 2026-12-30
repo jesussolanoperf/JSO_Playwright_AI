@@ -1,0 +1,11 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+reports/html/
+reports/artifacts/
+reports/junit/
+reports/screenshots/
+reports/traces/
+reports/videos/
+*.log

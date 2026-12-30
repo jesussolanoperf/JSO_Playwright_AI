@@ -1,0 +1,8 @@
+[
+  {
+    "scenario": "valid login",
+    "email": "demo.user.playwright@example.com",
+    "password": "Password123!",
+    "expectedUserLabel": "Logged in as"
+  }
+]
